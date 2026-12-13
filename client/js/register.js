@@ -137,7 +137,7 @@ registerForm.addEventListener("submit", async function (event) {
         showMessage("Creating your account...", "success");
 
         const response = await fetch(
-            "http://127.0.0.1:3000/api/auth/register",
+            "/api/auth/register",
             {
                 method: "POST",
 

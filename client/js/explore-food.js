@@ -148,7 +148,7 @@ displayFood(foodItems);
  // 7. CART FUNCTIONALITY (MONGODB)
  // =====================================
 
-const API_URL = "http://127.0.0.1:3000/api/cart";
+const API_URL = "/api/cart";
 
 // GET CART COUNT FROM DATABASE
 async function updateCartCount() {

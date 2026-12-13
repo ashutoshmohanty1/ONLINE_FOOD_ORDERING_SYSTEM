@@ -16,6 +16,10 @@ app.use(cors({
 app.use(express.json());
 app.use(cookieParser());
 
+app.get('/', (req, res) => {
+    res.send('Online Food Ordering API is running!');
+});
+
 app.use("/api/auth", userRouter);
 app.use('/api/cart', cartRouter);
 app.use('/api/addresses', addressRouter);
